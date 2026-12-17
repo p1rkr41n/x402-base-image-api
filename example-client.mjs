@@ -50,7 +50,7 @@ async function main() {
 
   if (!ALLOWED_MODELS.has(model)) {
     printUsageAndExit(
-      `Unsupported model "${model}". Choose "gpt-image-2.5" ($0.15) or "nano-banana" ($0.25).`
+      `Unsupported model "${model}". Choose "gpt-image-2.5" ($0.0456) or "nano-banana" ($0.0987).`
     );
   }
   if (!prompt || prompt.length > 1000) {

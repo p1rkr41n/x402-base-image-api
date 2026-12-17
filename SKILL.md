@@ -1,6 +1,6 @@
 ---
 name: x402-image-api
-description: Generate synchronous 1-shot AI images (gpt-image-2.5 at $0.15 USDC and nano-banana at $0.25 USDC) with no API key via x402 USDC on Base Mainnet (eip155:8453).
+description: Generate synchronous 1-shot AI images (gpt-image-2.5 at $0.0456 USDC and nano-banana at $0.0987 USDC) with no API key via x402 USDC on Base Mainnet (eip155:8453).
 ---
 
 # Image Generation API (x402 / Base USDC)
@@ -10,7 +10,10 @@ Generate synchronous 1-shot AI images with **no API key and no signup** via the 
 ## Base URL
 `https://x402-image-api.c961ee28dfaba5eda05582e98e3465de.workers.dev`
 
-Live discovery document: `GET https://x402-image-api.c961ee28dfaba5eda05582e98e3465de.workers.dev/SKILL.md`
+Live discovery endpoints:
+- `GET https://x402-image-api.c961ee28dfaba5eda05582e98e3465de.workers.dev/SKILL.md`
+- `GET https://x402-image-api.c961ee28dfaba5eda05582e98e3465de.workers.dev/llms.txt`
+- `GET https://x402-image-api.c961ee28dfaba5eda05582e98e3465de.workers.dev/.well-known/x402`
 
 ## Payment Network Details
 - **Protocol:** x402 v2 (`exact` EVM EIP-3009 scheme)
@@ -20,14 +23,14 @@ Live discovery document: `GET https://x402-image-api.c961ee28dfaba5eda05582e98e3
 
 ## Endpoints
 
-### 1. GPT Image 2.5 — `$0.15 USDC` per image
+### 1. GPT Image 2.5 — `$0.0456 USDC` per image
 - **Method & Path:** `POST https://x402-image-api.c961ee28dfaba5eda05582e98e3465de.workers.dev/v1/images/gpt-image-2.5`
 - **Content-Type:** `application/json`
 - **Input JSON:**
   - `prompt` (string, required, max `1000` chars)
   - `size` (string, optional): `"1024x1024"` (default), `"1536x1024"`, or `"1024x1536"`
 
-### 2. Nano Banana — `$0.25 USDC` per image
+### 2. Nano Banana — `$0.0987 USDC` per image
 - **Method & Path:** `POST https://x402-image-api.c961ee28dfaba5eda05582e98e3465de.workers.dev/v1/images/nano-banana`
 - **Content-Type:** `application/json`
 - **Input JSON:**
