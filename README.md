@@ -94,3 +94,11 @@ node example-client.mjs nano-banana "Studio product photo of matte black wireles
 - **GPT Image 2.5 (`$0.15` USDC):** [`0x38895147402e89c52fa0a9f52de4a71b29995a9986a02406e017a8bdeaeb5e9b`](https://basescan.org/tx/0x38895147402e89c52fa0a9f52de4a71b29995a9986a02406e017a8bdeaeb5e9b)
 - **Nano Banana (`$0.25` USDC):** [`0xdca6ef608908402fc942408d72ea2f0e208cc8923b88b572ceb6185fd2f9b555`](https://basescan.org/tx/0xdca6ef608908402fc942408d72ea2f0e208cc8923b88b572ceb6185fd2f9b555)
 - **Agentic.Market Index ID:** `x402-image-api-c961ee28dfaba5eda05582e98e3465de-workers-dev`
+
+---
+
+## Feedback & Model Requests
+
+Have bug reports, integration feedback, or want new models supported via x402? Submit a quick note (30 seconds, no sign-in required):
+- **Feedback Form:** https://forms.gle/biJiHNudaLS5zs8g8
+
