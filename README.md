@@ -1,8 +1,9 @@
-# x402 Image API (Base Mainnet USDC)
+# x402 Image API `v0.1.0` (Base Mainnet USDC)
 
 Generate synchronous, 1-shot AI images with **no API key, no signup, and no monthly subscription** using the [x402 payment protocol](https://www.x402.org/) on **Base Mainnet (`eip155:8453`)**.
 
 **Live Base URL:** `https://x402-image-api.c961ee28dfaba5eda05582e98e3465de.workers.dev`  
+**Prompt & Image Samples:** [`SAMPLES.md`](./SAMPLES.md)  
 **Agent Skill / Discovery:** [`GET /SKILL.md`](https://x402-image-api.c961ee28dfaba5eda05582e98e3465de.workers.dev/SKILL.md) · [`GET /llms.txt`](https://x402-image-api.c961ee28dfaba5eda05582e98e3465de.workers.dev/llms.txt) · [`GET /.well-known/x402`](https://x402-image-api.c961ee28dfaba5eda05582e98e3465de.workers.dev/.well-known/x402)
 
 ---
@@ -88,6 +89,12 @@ node example-client.mjs gpt-image-2.5 "A minimalist flat vector icon of a golden
 # Generate with nano-banana ($0.0987 USDC)
 node example-client.mjs nano-banana "Studio product photo of matte black wireless earbuds on slate stone" 1024x1024
 ```
+
+---
+
+## Prompt & Output Samples
+
+See real prompts paired with generated side-by-side outputs (`gpt-image-2.5` vs `nano-banana`) and BaseScan receipts in **[`SAMPLES.md`](./SAMPLES.md)**.
 
 ---
 
