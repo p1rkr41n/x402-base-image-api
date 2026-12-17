@@ -100,8 +100,16 @@ node example-client.mjs nano-banana "Studio product photo of matte black wireles
 
 ---
 
+## Roadmap (Next Update)
+
+Planned features for upcoming releases:
+- **Style-Based Image Generation:** Curated style presets (`Photorealistic`, `Anime`, `3D`, `Pixel Art`, `Flat Vector`) and reference-image style transfer.
+- **Multi-Call Style Consistency:** Consistent character / brand styling and custom style templates for autonomous agent pipelines.
+
+---
+
 ## Feedback & Model Requests
 
-Have bug reports, integration feedback, or want new models supported via x402? Submit a quick note (30 seconds, no sign-in required):
-- **Feedback Form:** https://forms.gle/biJiHNudaLS5zs8g8
+Have bug reports, integration feedback, or want to vote on upcoming style presets and new models? Submit a quick note (30 seconds, no sign-in required):
+- **Feedback & Feature Voting Form:** https://forms.gle/biJiHNudaLS5zs8g8
 
